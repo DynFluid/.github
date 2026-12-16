@@ -97,7 +97,6 @@ Our work is done with academic partners such as Sorbonne Université (Institut J
 - **Questions, bugs and ideas** are welcome in the issue tracker of each repository.
 - **Contributions:** please read the `CONTRIBUTING.md` of each project before opening a pull request.
 - **Citing our software:** each repository has a `CITATION.cff` file or a reference publication. Please cite it if our code is useful in your research.
-<!-- - **Contact:** [dynfluid.ensam.eu](https://dynfluid.ensam.eu) (TODO: add a contact e-mail address here) -->
 - **Address:** Laboratoire DynFluid, 151 boulevard de l'Hôpital, 75013 Paris, France
 
 ---
