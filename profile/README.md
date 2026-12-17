@@ -52,7 +52,7 @@ This organisation hosts the open-source software developed at DynFluid.
   <tr>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/dNamiLab/dNami">dNami</a></h3>
-      <p><img alt="Python" src="https://img.shields.io/badge/-Python-3776ab"> <img alt="Fortran" src="https://img.shields.io/badge/-Fortran-734f96"> <img alt="MPI" src="https://img.shields.io/badge/-MPI-555"></p>
+      <p><img alt="Python" src="https://img.shields.io/badge/-Python-3776ab"> <img alt="Fortran" src="https://img.shields.io/badge/-Fortran-734f96"> <img alt="C++" src="https://img.shields.io/badge/-C%2B%2B-00599c"> <img alt="MPI" src="https://img.shields.io/badge/-MPI-555"></p>
       <p>A framework for solving <b>systems of balance laws</b> ∂<sub>t</sub><b>q</b> = <i>f</i>(<b>q</b>) with explicit schemes on structured meshes. You write the equations in a readable Python syntax. dNami turns them into optimised Fortran (MPI, loop unrolling, cache blocking) that can be called from Python. The same code runs from a workstation to national supercomputers.</p>
       <p><i>Example use:</i> coupled ocean–atmosphere waves after the 2022 Hunga Tonga eruption.<br>
       📖 <a href="https://dnami.readthedocs.io">Documentation</a> · developed with OIST (Japan)</p>
